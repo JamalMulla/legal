@@ -1,0 +1,11 @@
+{
+  "_comment": "Copy this to <slug>.json for a new app. developer, contactEmail and jurisdiction default from scripts/build.mjs — only override them if this app differs. Fill the statements ACCURATELY: they must match the Play Data safety form and App Store privacy answers. Files starting with _ are ignored by the build.",
+  "slug": "myapp",
+  "appName": "My App",
+  "updated": "2026-01-01",
+  "filesStatement": "What the app does with the files/content it handles, and the on-device story if any.",
+  "analyticsStatement": "What analytics are collected (or 'This app collects no analytics.').",
+  "permissionsStatement": "What device access the app uses and why.",
+  "contentStatement": "What happens to user content (Terms).",
+  "accuracyStatement": "Any best-effort / no-guarantee caveat for the core function."
+}

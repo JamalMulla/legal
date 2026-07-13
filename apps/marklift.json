@@ -1,9 +1,6 @@
 {
   "slug": "marklift",
   "appName": "Marklift",
-  "developer": "Jamal Mulla",
-  "contactEmail": "jamaldevacc@gmail.com",
-  "jurisdiction": "England and Wales",
   "updated": "2026-07-13",
   "filesStatement": "Marklift converts PDF files to Markdown entirely on your device. The PDFs you select are read and processed locally, on your phone, and nothing about their contents leaves the device.",
   "analyticsStatement": "We use PostHog to collect anonymous, aggregated usage analytics, for example that the app was opened or that a conversion happened, so we can understand how the app is used and improve it. These events do not include the contents of your files or any personal identifier, and are tied only to a random anonymous identifier, not to you. Analytics are hosted in the EU.",

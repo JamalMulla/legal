@@ -18,10 +18,21 @@ const fill = (template, vars) =>
     return vars[k];
   });
 
+// Pipeline-wide defaults; a per-app config only overrides what differs. Keeps
+// contact/developer/jurisdiction identical across every app's docs.
+const DEFAULTS = {
+  developer: "Jamal Mulla",
+  contactEmail: "contact@jamalmulla.dev",
+  jurisdiction: "England and Wales",
+};
+
 const apps = fs
   .readdirSync(path.join(root, "apps"))
-  .filter((f) => f.endsWith(".json"))
-  .map((f) => JSON.parse(fs.readFileSync(path.join(root, "apps", f), "utf8")));
+  .filter((f) => f.endsWith(".json") && !f.startsWith("_"))
+  .map((f) => ({
+    ...DEFAULTS,
+    ...JSON.parse(fs.readFileSync(path.join(root, "apps", f), "utf8")),
+  }));
 
 const rows = [];
 for (const a of apps) {
