@@ -1,0 +1,10 @@
+{
+  "slug": "splitkin",
+  "appName": "Splitkin",
+  "updated": "2026-07-15",
+  "filesStatement": "Splitkin tracks shared group expenses. Your groups and expenses are stored on your device first and the app works fully offline. If you sign in and share a group, that group's data (group name, member names, expense descriptions, amounts and payments) is stored on our server, hosted in the United Kingdom, so it can sync between group members and be viewed by people you share the invite link with. Groups you never share stay on your device only.",
+  "analyticsStatement": "We use PostHog to collect anonymous, aggregated usage analytics, for example that a group was created or an expense was added, so we can understand how the app is used and improve it. These events do not include expense descriptions, amounts, names or any personal identifier, and are tied only to a random anonymous identifier, not to you. Analytics are hosted in the EU.",
+  "permissionsStatement": "Creating an account is optional and only needed to sync and share groups; accounts use your email address, handled by Google Firebase Authentication, solely for signing you in. If you use receipt scanning (a paid feature), the photo you choose is sent to our server and passed to an AI service to read the line items; receipt images are processed and not stored by us. Anyone who receives a group invite link can view that group and add expenses to it as a guest, so only share links with people in the group.",
+  "contentStatement": "Your groups and expenses belong to you. You can delete a group at any time from the app, which removes it from your device, and deleting a shared group removes it from your server-synced view. To request deletion of server-side data or your account, contact us.",
+  "accuracyStatement": "Splitkin's balance and settle-up calculations are deterministic and thoroughly tested, but Splitkin is a record-keeping tool, not a payment service, and does not move money. Settle up with your group using whatever payment method you prefer."
+}
