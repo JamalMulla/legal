@@ -1,0 +1,10 @@
+{
+  "slug": "tradeslip",
+  "appName": "Tradeslip",
+  "updated": "2026-07-25",
+  "filesStatement": "Tradeslip helps tradespeople create quotes and invoices for their clients. Your business details, clients, quotes and invoices are stored on your device and the app works fully offline with no account required. If you subscribe to Tradeslip Pro and sign in, that data is also stored on our server so it can sync between your devices and be backed up.",
+  "analyticsStatement": "We use PostHog to collect anonymous, aggregated usage analytics, for example that a quote was created or shared, so we can understand how the app is used and improve it. These events do not include client names, addresses, amounts or any personal identifier, and are tied only to a random anonymous identifier, not to you. Analytics are hosted in the EU.",
+  "permissionsStatement": "Creating an account is optional and only needed for Tradeslip Pro's cloud sync/backup; accounts use your email address, handled by Google Firebase Authentication, solely for signing you in. Choosing a logo image uses your device's photo library, accessed only for the image you pick. Sharing a quote or invoice PDF uses your device's share sheet (e.g. WhatsApp, email, SMS) to send a file you generate; we do not see or store where you send it.",
+  "contentStatement": "Your business details, clients, quotes and invoices belong to you. You can delete any client, quote or invoice at any time from the app. To request deletion of server-side Pro sync data or your account, contact us.",
+  "accuracyStatement": "Tradeslip is a quoting and invoicing tool, not an accountant or legal adviser. You are responsible for checking that quotes and invoices you send meet your own legal and tax obligations (for example VAT registration and record-keeping requirements)."
+}

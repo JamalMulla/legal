@@ -1,0 +1,10 @@
+{
+  "slug": "tuck",
+  "appName": "Tuck",
+  "updated": "2026-11-22",
+  "filesStatement": "Your notes are stored on your device. To sort a note, Tuck sends its text, together with the list of categories and the tags you already use, to our relay server, which passes it to AI models through OpenRouter with zero data retention: the providers may not store or train on it. Our relay does not store or log the contents of your notes. Nothing else leaves your device, and there is no cloud copy of your notes, so uninstalling the app deletes them.",
+  "analyticsStatement": "We use PostHog to collect anonymous, aggregated usage analytics, for example that the app was opened, a note was saved or which category a note was sorted into, so we can understand how the app is used and improve it. These events never include the text of your notes and are tied only to a random anonymous identifier, not to you. Analytics are hosted in the EU. To protect the AI service from abuse, the app signs in with an anonymous Firebase account; it contains no name, email or other personal details.",
+  "permissionsStatement": "Tuck needs internet access to sort notes. It does not request access to your contacts, location, camera, microphone or files.",
+  "contentStatement": "You own your notes. They stay on your device and are only sent, without being stored, to sort them as described in the Privacy Policy.",
+  "accuracyStatement": "Categories and tags are suggested automatically by AI and may sometimes be wrong; you can refile any note yourself."
+}
