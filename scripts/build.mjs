@@ -11,6 +11,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const tpl = (name) => fs.readFileSync(path.join(root, "templates", name), "utf8");
 const privacyTpl = tpl("privacy.html");
 const termsTpl = tpl("terms.html");
+const deleteTpl = tpl("delete-account.html");
 
 const fill = (template, vars) =>
   template.replace(/\{\{(\w+)\}\}/g, (_, k) => {
@@ -49,6 +50,15 @@ for (const a of apps) {
     PERMISSIONS_STATEMENT: a.permissionsStatement,
     CONTENT_STATEMENT: a.contentStatement,
     ACCURACY_STATEMENT: a.accuracyStatement,
+    // Apps with no account and no server keep the standard wording; apps with
+    // sign-in describe their account and how to delete it instead.
+    FILES_TAIL: a.accountStatement ? "" : " We operate no server that receives, stores, or\n    processes your file contents, and your files are never uploaded or shared.",
+    COLLECTION_SECTION: a.accountStatement
+      ? `    <h2>Your account</h2>\n    <p>${a.accountStatement}</p>\n\n` +
+        `    <h2>Deleting your account</h2>\n    <p>${a.deleteStatement}</p>`
+      : "    <h2>What we do not collect</h2>\n    <p>We do not require an account and do not ask for your name, email, or\n" +
+        "    other personal identifiers. We do not collect the contents of your files.\n" +
+        "    We do not use advertising or sell data to anyone.</p>",
   };
   for (const [doc, template] of [
     ["privacy", privacyTpl],
@@ -57,6 +67,12 @@ for (const a of apps) {
     const dir = path.join(root, a.slug, doc);
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, "index.html"), fill(template, vars));
+  }
+  // Google Play asks apps with accounts for a web page explaining deletion.
+  if (a.deleteStatement) {
+    const dir = path.join(root, a.slug, "delete-account");
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, "index.html"), fill(deleteTpl, { ...vars, DELETE_STATEMENT: a.deleteStatement }));
   }
   rows.push(
     `<li><strong>${a.appName}</strong> — ` +
